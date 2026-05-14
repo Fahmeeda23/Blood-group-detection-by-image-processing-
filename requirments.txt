@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+numpy
+Pillow
+streamlit
+pyyaml
+requests
